@@ -1,6 +1,6 @@
 {% set name = "bamnostic" %}
-{% set version = "2.0.0" %}
-{% set sha256 = "9181b86d9d1eeb69cd910f3581e43f06ac27ed35972c6669ff17eb938fca5735" %}
+{% set version = "2.0.1" %}
+{% set sha256 = "6d369d72088782db670742259003e405622ffb523e4c77290959f9135db8f4a5" %}
 
 package:
   name: {{ name|lower }}
