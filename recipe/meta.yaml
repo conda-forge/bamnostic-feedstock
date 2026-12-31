@@ -1,13 +1,13 @@
 {% set name = "bamnostic" %}
-{% set version = "2.0.1" %}
-{% set sha256 = "6d369d72088782db670742259003e405622ffb523e4c77290959f9135db8f4a5" %}
+{% set version = "2.0.2" %}
+{% set sha256 = "8a585fac6800f3ae9474b2fea3bc9eb5ab1e1f8aa7d5c8bc6637cf3bb920476a" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
